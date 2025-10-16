@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "526274062969",
+    "project_id": "first-one-ceedb",
+    "storage_bucket": "first-one-ceedb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:526274062969:android:5b4f5913d421927e4d02a8",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRrk_1PFlOJljWbv6AHaEXwisLfoqbpyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
